@@ -1,22 +1,22 @@
 {
   "linux-xanmod-edge": {
-    "hash": "sha256-4Tdy+Zn6XP3IzpUz8KVhhIbllNhQfwu4esDifKQfT/M=",
-    "url": "https://gitlab.com/xanmod/linux/-/archive/7.3.10-xanmod1.tar.bz2",
-    "version": "7.3.10-xanmod1"
+    "hash": "sha256-KL6iUYnMX64ycT+OkHMNYky7mWr18NUrTDiyG0Oxbgg=",
+    "url": "https://gitlab.com/xanmod/linux/-/archive/7.3.10-xanmod2.tar.bz2",
+    "version": "7.3.10-xanmod2"
   },
   "linux-xanmod-lts": {
-    "hash": "sha256-8gsZrwnBqm8bccowUyEaEwMBQS5IccvXfiRx/XZX/To=",
-    "url": "https://gitlab.com/xanmod/linux/-/archive/6.18.69-xanmod1.tar.bz2",
-    "version": "6.18.69-xanmod1"
+    "hash": "sha256-PfvHC+skI/2l/y804YmlWb2qTZY2Xkpdw4XDfLpHIDc=",
+    "url": "https://gitlab.com/xanmod/linux/-/archive/6.18.69-xanmod2.tar.bz2",
+    "version": "6.18.69-xanmod2"
   },
   "linux-xanmod-main": {
-    "hash": "sha256-4Tdy+Zn6XP3IzpUz8KVhhIbllNhQfwu4esDifKQfT/M=",
-    "url": "https://gitlab.com/xanmod/linux/-/archive/7.3.10-xanmod1.tar.bz2",
-    "version": "7.3.10-xanmod1"
+    "hash": "sha256-KL6iUYnMX64ycT+OkHMNYky7mWr18NUrTDiyG0Oxbgg=",
+    "url": "https://gitlab.com/xanmod/linux/-/archive/7.3.10-xanmod2.tar.bz2",
+    "version": "7.3.10-xanmod2"
   },
   "linux-xanmod-rt": {
-    "hash": "sha256-KEZeoibcJSefVvp4ON7+9ppBJSFzF5z3u9X9gatKcWc=",
-    "url": "https://gitlab.com/xanmod/linux/-/archive/6.18.68-rt-xanmod1.tar.bz2",
-    "version": "6.18.68-rt-xanmod1"
+    "hash": "sha256-YcWVN0yxaDzf+cLUcnAyq9ELGdRt/zmURdbMmf51FSo=",
+    "url": "https://gitlab.com/xanmod/linux/-/archive/6.18.69-rt-xanmod2.tar.bz2",
+    "version": "6.18.69-rt-xanmod2"
   }
 }
